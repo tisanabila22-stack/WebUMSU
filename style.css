@@ -1,0 +1,121 @@
+:root {
+    --main-blue: #0d6efd;
+    --dark-blue: #0a58ca;
+    --light-bg: #f4f8ff;
+    --white: #ffffff;
+}
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* BODY */
+body {
+    background: var(--white);
+    color: #333;
+    transition: 0.3s;
+}
+
+/* DARK MODE */
+body.dark-theme {
+    background: #121212;
+    color: white;
+}
+
+/* TOP BAR */
+.top-bar {
+    background: var(--dark-blue);
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+/* NAV */
+nav {
+    background: var(--main-blue);
+    padding: 15px;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a, button {
+    color: white;
+    text-decoration: none;
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(13,110,253,0.7), rgba(0,0,0,0.7)),
+    url('https://picsum.photos/1200/800');
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+/* BUTTON */
+.btn-fill {
+    background: white;
+    color: var(--main-blue);
+    padding: 10px 20px;
+    margin: 10px;
+    display: inline-block;
+}
+
+/* STATS */
+.stats {
+    display: flex;
+    justify-content: space-around;
+    background: var(--main-blue);
+    color: white;
+    padding: 40px;
+}
+
+/* SECTION */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* CARD */
+.card, .news-card {
+    background: var(--light-bg);
+    padding: 20px;
+    border-radius: 10px;
+    margin: 10px;
+}
+
+/* GRID */
+.card-grid, .news-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* FOOTER */
+footer {
+    background: var(--dark-blue);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
